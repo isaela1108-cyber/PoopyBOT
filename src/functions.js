@@ -6725,7 +6725,7 @@ functions.requestData = async function () {
         }
     } else {
         console.log(`${bot.user.displayName}: gathering from mongodb`)
-        const dataGather = require('./dataGather');
+        const dataGather = require('./dataGathering');
         data.data.botData = await dataGather.botData(config.database)
         if (Object.keys(globaldata).length <= 0) {
             data.globaldata = await dataGather.globalData()
